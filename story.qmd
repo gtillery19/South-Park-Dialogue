@@ -1,6 +1,6 @@
 ---
-title: "The Rise of Randy Marsh"
-subtitle: "A STORY ABOUT SOUTH PARK'S CHANGING FOCUS"
+title: "Southpark Background"
+subtitle: "THE SHOW, ITS CHARACTERS, AND ITS CHANGING FOCUS"
 format: html
 ---
 
@@ -36,7 +36,65 @@ format: html
 </svg>
 </div>
 
-## The discovery
+## The show
+
+*South Park* is an animated sitcom set in a Colorado mountain town. It began in 1997 as a school-centered comedy following four children - Stan, Kyle, Cartman, and Kenny - through family life, friendships, and the unusual events of their community. The show is known for fast production, pointed social satire, and an animated style that makes its fictional South Park feel both ordinary and chaotic.
+
+## Key characters
+
+<div class="kids-character-banner">
+
+![Stan, Kyle, Cartman, and Kenny](images/kids.png)
+
+</div>
+
+::: {.character-profile-grid}
+::: {.character-profile}
+### Stan Marsh
+
+A generally thoughtful boy who often serves as the show's moral center. As the series progressed, his family life - especially the more prominent role of his father, Randy - became increasingly important.
+:::
+
+::: {.character-profile}
+### Kyle Broflovski
+
+A curious and ethical member of the boys' group who frequently argues with Cartman. Kyle is often one of the show's strongest voices for reason.
+:::
+
+::: {.character-profile}
+### Eric Cartman
+
+A manipulative, self-centered, and frequently outrageous boy whose schemes shape many episodes. Cartman's personality helps the series turn everyday school conflicts into larger social satire.
+:::
+
+::: {.character-profile}
+### Kenny McCormick
+
+The quiet, impoverished friend known for a muffled voice and frequent dramatic deaths in the show's early seasons. Kenny remains an important part of the central boys' group.
+:::
+
+::: {.character-profile}
+![Randy Marsh](images/Randy.png){.character-portrait .randy-portrait}
+
+### Randy Marsh
+
+Stan's father and a geologist who becomes increasingly central to the show's later stories. Randy is a major example of the widening focus on adult characters and family life.
+:::
+
+::: {.character-profile}
+### Sharon Marsh
+
+Stan's mother and Randy's wife. Sharon represents the concerns and frustrations of the Marsh family as the series gives more attention to adult relationships.
+:::
+:::
+
+## Why the subject matter changed
+
+The stories expanded beyond playground and classroom problems to include politics, media, technology, religion, celebrity culture, and adult family life. The show increasingly used serial storylines and long-running situations rather than treating every episode as an isolated children-centered adventure.
+
+The creators and the audience aged alongside the series. Trey Parker and Matt Stone have spent more than two decades writing about American life from a longer perspective, while viewers who began as children grew into adulthood. Those changes made adult experiences and broader social conflicts a natural fit for later seasons. This context does not prove that aging caused the dialogue shift, but it helps explain why the show's subjects and characters could broaden over time.
+
+## The dialogue discovery
 
 For much of its early history, *South Park* primarily followed Stan, Kyle, Cartman, and Kenny. The transcript data points to a striking change in dialogue prominence: Randy Marsh's share rises as Stan Marsh's share declines.
 

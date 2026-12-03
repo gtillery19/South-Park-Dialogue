@@ -8,6 +8,12 @@ format: html
 
 *South Park* began with four elementary-school students at its center. As the series progressed, adult characters - especially Randy - became more prominent in its storytelling. This investigation asks whether the dialogue data supports that shift and what it can tell us about it.
 
+<div class="kids-character-banner">
+
+![Stan, Kyle, Cartman, and Kenny](images/kids.png)
+
+</div>
+
 The analysis uses transcript lines from the [`southparkr` package](https://github.com/pdrhlik/southparkr), covering seasons 1-21 (1997-2017). Dialogue share measures who speaks, not screen time or story importance. The selected adult cast is Randy, Mr. Garrison, Chef, Gerald, Sharon, and Mr. Mackey.
 
 ```{r}

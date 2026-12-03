@@ -11,7 +11,7 @@ website:
       - href: index.qmd
         text: Home
       - href: story.qmd
-        text: Story
+        text: Southpark background
       - href: methods.qmd
         text: Stan vs. Randy
       - href: conclusion.qmd

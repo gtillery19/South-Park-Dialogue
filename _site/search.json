@@ -11,14 +11,14 @@
     "href": "index.html",
     "title": "The Evolution of South Park",
     "section": "",
-    "text": "South Park began with four elementary-school students at its center. As the series progressed, adult characters - especially Randy - became more prominent in its storytelling. This investigation asks whether the dialogue data supports that shift and what it can tell us about it.\nThe analysis uses transcript lines from the southparkr package, covering seasons 1-21 (1997-2017). Dialogue share measures who speaks, not screen time or story importance. The selected adult cast is Randy, Mr. Garrison, Chef, Gerald, Sharon, and Mr. Mackey."
+    "text": "South Park began with four elementary-school students at its center. As the series progressed, adult characters - especially Randy - became more prominent in its storytelling. This investigation asks whether the dialogue data supports that shift and what it can tell us about it.\n\n\n\n\nStan, Kyle, Cartman, and Kenny\n\n\n\nThe analysis uses transcript lines from the southparkr package, covering seasons 1-21 (1997-2017). Dialogue share measures who speaks, not screen time or story importance. The selected adult cast is Randy, Mr. Garrison, Chef, Gerald, Sharon, and Mr. Mackey."
   },
   {
     "objectID": "index.html#introduction",
     "href": "index.html#introduction",
     "title": "The Evolution of South Park",
     "section": "",
-    "text": "South Park began with four elementary-school students at its center. As the series progressed, adult characters - especially Randy - became more prominent in its storytelling. This investigation asks whether the dialogue data supports that shift and what it can tell us about it.\nThe analysis uses transcript lines from the southparkr package, covering seasons 1-21 (1997-2017). Dialogue share measures who speaks, not screen time or story importance. The selected adult cast is Randy, Mr. Garrison, Chef, Gerald, Sharon, and Mr. Mackey."
+    "text": "South Park began with four elementary-school students at its center. As the series progressed, adult characters - especially Randy - became more prominent in its storytelling. This investigation asks whether the dialogue data supports that shift and what it can tell us about it.\n\n\n\n\nStan, Kyle, Cartman, and Kenny\n\n\n\nThe analysis uses transcript lines from the southparkr package, covering seasons 1-21 (1997-2017). Dialogue share measures who speaks, not screen time or story importance. The selected adult cast is Randy, Mr. Garrison, Chef, Gerald, Sharon, and Mr. Mackey."
   },
   {
     "objectID": "index.html#at-a-glance",
@@ -63,30 +63,51 @@
     "text": "05 - Summary\nThe boys’ mean share of transcript lines falls from 37.5% in seasons 1-7 to 28.9% in seasons 15-21. The selected adults’ mean share rises more modestly, from 10.1% to 11.5%.\nRandy becomes dominant within the selected adult cast, accounting for 4% of its lines in season 1 and 75% in season 21. The adult-led episode measure also peaks during the serialized-storyline period in this dataset.\nFor the concise takeaway, see Findings. For data definitions and limitations, see Methods."
   },
   {
-    "objectID": "story.html#the-discovery",
-    "href": "story.html#the-discovery",
-    "title": "The Rise of Randy Marsh",
-    "section": "The discovery",
-    "text": "The discovery\nFor much of its early history, South Park primarily followed Stan, Kyle, Cartman, and Kenny. The transcript data points to a striking change in dialogue prominence: Randy Marsh’s share rises as Stan Marsh’s share declines."
+    "objectID": "story.html#the-show",
+    "href": "story.html#the-show",
+    "title": "Southpark Background",
+    "section": "The show",
+    "text": "The show\nSouth Park is an animated sitcom set in a Colorado mountain town. It began in 1997 as a school-centered comedy following four children - Stan, Kyle, Cartman, and Kenny - through family life, friendships, and the unusual events of their community. The show is known for fast production, pointed social satire, and an animated style that makes its fictional South Park feel both ordinary and chaotic."
+  },
+  {
+    "objectID": "story.html#key-characters",
+    "href": "story.html#key-characters",
+    "title": "Southpark Background",
+    "section": "Key characters",
+    "text": "Key characters\n\n\n\n\nStan, Kyle, Cartman, and Kenny\n\n\n\n\n\nStan Marsh\nA generally thoughtful boy who often serves as the show’s moral center. As the series progressed, his family life - especially the more prominent role of his father, Randy - became increasingly important.\n\n\nKyle Broflovski\nA curious and ethical member of the boys’ group who frequently argues with Cartman. Kyle is often one of the show’s strongest voices for reason.\n\n\nEric Cartman\nA manipulative, self-centered, and frequently outrageous boy whose schemes shape many episodes. Cartman’s personality helps the series turn everyday school conflicts into larger social satire.\n\n\nKenny McCormick\nThe quiet, impoverished friend known for a muffled voice and frequent dramatic deaths in the show’s early seasons. Kenny remains an important part of the central boys’ group.\n\n\n\n\n\nRandy Marsh\n\n\n\nRandy Marsh\nStan’s father and a geologist who becomes increasingly central to the show’s later stories. Randy is a major example of the widening focus on adult characters and family life.\n\n\n\nSharon Marsh\nStan’s mother and Randy’s wife. Sharon represents the concerns and frustrations of the Marsh family as the series gives more attention to adult relationships."
+  },
+  {
+    "objectID": "story.html#why-the-subject-matter-changed",
+    "href": "story.html#why-the-subject-matter-changed",
+    "title": "Southpark Background",
+    "section": "Why the subject matter changed",
+    "text": "Why the subject matter changed\nThe stories expanded beyond playground and classroom problems to include politics, media, technology, religion, celebrity culture, and adult family life. The show increasingly used serial storylines and long-running situations rather than treating every episode as an isolated children-centered adventure.\nThe creators and the audience aged alongside the series. Trey Parker and Matt Stone have spent more than two decades writing about American life from a longer perspective, while viewers who began as children grew into adulthood. Those changes made adult experiences and broader social conflicts a natural fit for later seasons. This context does not prove that aging caused the dialogue shift, but it helps explain why the show’s subjects and characters could broaden over time."
+  },
+  {
+    "objectID": "story.html#the-dialogue-discovery",
+    "href": "story.html#the-dialogue-discovery",
+    "title": "Southpark Background",
+    "section": "The dialogue discovery",
+    "text": "The dialogue discovery\nFor much of its early history, South Park primarily followed Stan, Kyle, Cartman, and Kenny. The transcript data points to a striking change in dialogue prominence: Randy Marsh’s share rises as Stan Marsh’s share declines."
   },
   {
     "objectID": "story.html#the-evidence",
     "href": "story.html#the-evidence",
-    "title": "The Rise of Randy Marsh",
+    "title": "Southpark Background",
     "section": "The evidence",
     "text": "The evidence\nThis interactive chart compares Randy and Stan’s recorded dialogue lines as a share of all transcript lines in each season. Hover over a point to see the season’s line count and share. The data comes from the southparkr package and covers seasons 1-21 (1997-2017).\n\n\n\n\n\n\nIn seasons 1-7, Randy averages 2.1% of recorded lines, compared with Stan’s 11.9%. By seasons 15-21, Randy’s average rises to 6%, while Stan’s falls to 6.1%. In the later period, their dialogue shares are nearly equal."
   },
   {
     "objectID": "story.html#why-it-matters",
     "href": "story.html#why-it-matters",
-    "title": "The Rise of Randy Marsh",
+    "title": "Southpark Background",
     "section": "Why it matters",
     "text": "Why it matters\nRandy’s rising prominence suggests that the show’s narrative focus expanded beyond the boys’ experiences to give more space to adult and family perspectives. The change also overlaps with seasons that experimented with continuing storylines, including season 18 and season 20. That timing offers context, but this chart cannot show that serialization or social satire caused Randy’s rise. Dialogue share measures who speaks, not screen time or story importance."
   },
   {
     "objectID": "story.html#beyond-the-data",
     "href": "story.html#beyond-the-data",
-    "title": "The Rise of Randy Marsh",
+    "title": "Southpark Background",
     "section": "Beyond the data",
     "text": "Beyond the data\nThe transcripts end at season 21, so they do not include season 22. That boundary matters: season 22 introduced Tegridy Farms, giving Randy an ongoing storyline largely independent of the boys. It is a later example of Randy-centered storytelling, not something this dataset can measure. See the season 22 overview and South Park: Randy on Prime Video.\nFor the full data investigation and methods, return to the Home page."
   },
