@@ -218,6 +218,8 @@ cast_share_plot <- cast_season_counts |>
 ggplotly(cast_share_plot, tooltip = "text")
 ```
 
+Other characters account for the remaining share of transcript lines and are not included in this comparison.
+
 Across seasons 1-7, the boys average `r round(early_boys_share, 1)`% of recorded lines; across seasons 15-21, their average is `r round(late_boys_share, 1)`%. The selected adults' mean share shifts more modestly, from `r round(early_adult_share, 1)`% to `r round(late_adult_share, 1)`%.
 
 ## 02 - The Randy effect
